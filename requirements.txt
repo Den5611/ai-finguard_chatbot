@@ -3,4 +3,9 @@ numpy
 pandas
 scikit-learn
 statsmodels
- 
+fastapi
+uvicorn[standard]
+aiogram
+httpx
+pydantic
+
